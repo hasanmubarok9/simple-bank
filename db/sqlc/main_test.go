@@ -13,7 +13,7 @@ var testQueries *Queries
 
 const (
 	dbDriver = "postgres"
-	dbSource = "postgresql://root:secret@localhost:5432/simple_bank?sslmode=disable"
+	dbSource = "postgresql://postgres:secret@localhost:5432/simple-bank?sslmode=disable"
 )
 
 func TestMain(m *testing.M) {
