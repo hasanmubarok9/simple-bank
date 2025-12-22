@@ -16,4 +16,4 @@ migratedown:
 sqlc:
 	sqlc generate
 
-.PHONY: createdb dropdb
+.PHONY: postgres createdb dropdb migrateup migratedown sqlc
