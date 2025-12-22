@@ -1,1 +1,5 @@
-db/sqlc
+# Ignore database migration and sqlc generated files
+db/sqlc/*
+
+# Do not ignore files with _test.go suffix
+!db/sqlc/*_test.go
